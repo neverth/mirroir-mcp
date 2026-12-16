@@ -241,13 +241,18 @@ final class MirroringBridge: Sendable {
     /// Uses an exact-string match on AX menu and item titles. On non-English
     /// macOS locales iPhone Mirroring's menu titles are translated and the
     /// AX lookup misses; for the three View-menu navigation items the
-    /// Cmd+digit keyboard shortcuts are locale-invariant, so the bridge
-    /// falls back to CGEvent in that case (issue #23).
+    /// Cmd+digit command keys are locale-invariant, so the bridge first presses
+    /// the matching AX menu item by command key (without activating the app)
+    /// and only falls back to CGEvent when that path fails (issue #23).
     func triggerMenuAction(menu menuName: String, item itemName: String) -> Bool {
         if axTriggerMenuAction(menu: menuName, item: itemName) {
             return true
         }
         if let shortcut = MenuShortcuts.viewNavShortcut(for: itemName) {
+            if pressMenuItem(commandKey: shortcut.label) {
+                DebugLog.log("menu", "AX title miss for '\(menuName)' > '\(itemName)' — pressed menu item via Cmd+\(shortcut.label)")
+                return true
+            }
             DebugLog.log("menu", "AX miss for '\(menuName)' > '\(itemName)' (likely localized title) — falling back to Cmd+\(shortcut.label)")
             return triggerKeyboardShortcut(keycode: shortcut.keycode)
         }

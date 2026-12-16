@@ -275,4 +275,16 @@ final class SpotlightDetectorTests: XCTestCase {
         XCTAssertFalse(SpotlightDetector.holdsQuery(elements: screen))
         XCTAssertTrue(SpotlightDetector.isSpotlightVisible(elements: screen))
     }
+
+    func testSimplifiedChineseSpotlightPhrasesAreRecognized() {
+        let screen = [
+            point("最佳搜索结果", 54, 102),
+            point(icon, 56, 150),
+            point("京东", 56, 185),
+            point("在App中搜索", 255, 302),
+            point("京东 — 打开", 115, 641),
+        ]
+        XCTAssertTrue(SpotlightDetector.isSpotlightVisible(elements: screen))
+        XCTAssertTrue(SpotlightDetector.returnOpensApp(elements: screen, name: "京东"))
+    }
 }

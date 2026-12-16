@@ -26,6 +26,9 @@ Text of the lock screen and the passcode prompt.
 - swipe up to open
 - press home to open
 - emergency
+- 输入密码
+- 向上轻扫以打开
+- 紧急呼叫
 
 ## Spotlight Top Hit
 
@@ -34,6 +37,7 @@ behind it shows none.
 
 - top hit
 - meilleur résultat
+- 最佳搜索结果
 
 ## Spotlight Open
 
@@ -44,6 +48,7 @@ The word the search field adds after the query when Return would open an app
 - ouvrir
 - abrir
 - öffnen
+- 打开
 
 ## Spotlight Store Button
 
@@ -54,6 +59,7 @@ saying it opens it ("OpenTable — Ouvrir" over an "Obtenir" card, XR, iOS 26,
 
 - get
 - obtenir
+- 获取
 
 ## Navigation
 
@@ -81,6 +87,8 @@ Spotlight adds when it opens as a bare field over the Home Screen (iOS 27,
 - suggestions de siri
 - siri-vorschläge
 - sugerencias de siri
+- 在app中搜索
+- siri建议
 
 ## Home Search Pill
 
@@ -111,6 +119,12 @@ the explorer taps the first one it finds on a dialog.
 - close
 - ok
 - allow
+- 不允许
+- 要求app不跟踪
+- 以后
+- 取消
+- 好
+- 允许
 
 ## Alert Title
 
@@ -134,6 +148,8 @@ until someone answers it. `.*` stands for any text between two parts.
 
 - would like to paste from
 - allow paste
+- 想从.*粘贴
+- 允许粘贴
 
 ## Settings App
 
@@ -142,6 +158,7 @@ opens; the first that launches is used.
 
 - settings
 - réglages
+- 设置
 
 ## Settings Airplane Row
 
@@ -152,6 +169,7 @@ phone in each language; the first one on screen is used.
 
 - airplane
 - mode avion
+- 飞行模式
 
 ## Settings Wi-Fi Row
 
@@ -159,6 +177,7 @@ The label of the Settings row that opens the Wi-Fi page for `wifi_on` and
 `wifi_off`.
 
 - wi-fi
+- 无线局域网
 
 ## Settings Wi-Fi Switch
 
@@ -166,6 +185,7 @@ The label of the row on the Wi-Fi page holding the Wi-Fi switch. The page
 title often reads the same; the row whose switch is found is used.
 
 - wi-fi
+- 无线局域网
 
 ## Settings Cellular Row
 
@@ -175,6 +195,7 @@ The label of the Settings row that opens the cellular page for
 - cellular
 - mobile service
 - réseau cellulaire
+- 蜂窝网络
 
 ## Settings Cellular Switch
 
@@ -185,6 +206,7 @@ Principale >`), which `set_network` refuses rather than guesses.
 - cellular data
 - mobile data
 - données cellulaires
+- 蜂窝数据
 
 ## Control Center Airplane Tile
 
@@ -194,12 +216,14 @@ The whole label of Airplane Mode's tile on Control Center's connectivity page
 
 - airplane mode
 - mode avion
+- 飞行模式
 
 ## Control Center Wi-Fi Tile
 
 The whole label of the Wi-Fi tile on Control Center's connectivity page.
 
 - wi-fi
+- 无线局域网
 
 ## Control Center Cellular Tile
 
@@ -209,6 +233,7 @@ page. With two SIMs the line under it names the line in use (`Principale`).
 - cellular data
 - mobile data
 - données cellulaires
+- 蜂窝数据
 
 ## Control Center Off State
 
@@ -222,3 +247,5 @@ iOS 27, 2026-11-24), which is the off that `wifi_off` reaches.
 - non
 - not connected
 - non connecté
+- 关闭
+- 未连接
